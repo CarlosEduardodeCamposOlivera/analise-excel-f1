@@ -1,0 +1,9 @@
+# Arquivos temporários (aparecem quando o arquivo está aberto)
+~$*
+# Lixo do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+# Rascunhos que não vão para o portfólio
+rascunhos/
+
