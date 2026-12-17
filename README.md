@@ -34,7 +34,17 @@ Os CSVs originais ficam em dados\_f1/ e não são editados.
 
 P1. Quantas temporadas, corridas, pilotos, equipes e circuitos existem na base?
 
+
+
+**Resposta:** 75 temporadas (1950–2024), 1.125 corridas, 861 pilotos, 211 equipes e 77 circuitos.
+
+
+
 P2. Que porcentagem dos resultados não tem posição final?
+
+
+
+**Resposta:** 40,9%. Quebra de motor foi descoberto como o motivo mais comum (Engine, 1886), investigado através da coluna *SemPosição* usando CONT.SES e classificando do maior para o menor.
 
 
 
@@ -102,5 +112,5 @@ imagens/: prints do dashboard
 
 
 
-Em andamento: Módulo 1 de 6 (limpeza dos dados).
+Em andamento: Módulo 2 de 6 (fórmulas e PROCX).
 
