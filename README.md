@@ -56,9 +56,97 @@ P2. Que porcentagem dos resultados não tem posição final?
 
 P3. Quem são os 10 pilotos com mais vitórias na história?
 
+
+
+**Resposta:** 
+
+
+
+Lewis Hamilton		105
+
+Michael Schumacher	91
+
+Max Verstappen		63
+
+Sebastian Vettel	53
+
+Alain Prost		51
+
+Ayrton Senna		41
+
+Fernando Alonso		32
+
+Nigel Mansell		31
+
+Jackie Stewart		27
+
+Niki Lauda		25
+
+Jim Clark		25
+
+
+
+
+
 P4. Quais equipes mais venceram corridas?
 
+
+
+**Resposta:** 
+
+
+
+Ferrari		249
+
+McLaren		185
+
+Mercedes	129
+
+Red Bull	122
+
+Williams	114
+
+Team Lotus	45
+
+Renault		35
+
+Benetton	27
+
+Tyrrell		23
+
+Brabham		23
+
+
+
 P5. Quantas vitórias têm os pilotos brasileiros, e de quem são?
+
+
+
+
+
+Vitórias de Brasileiros:	101
+
+Brasileiros que correram:	32
+
+Pódios de Brasileiros: 		293
+
+
+
+
+
+Piloto		      Corridas		Vitórias	Pódios
+
+Ayrton Senna		162		  41		  80
+
+Nelson Piquet		207		  23		  60
+
+Emerson Fittipaldi	149		  14		  35
+
+Felipe Massa		271		  11		  41
+
+Rubens Barrichello	326		  11		  68
+
+Carlos Pace		73		   1		   6
 
 
 
